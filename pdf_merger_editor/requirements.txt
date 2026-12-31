@@ -1,2 +1,4 @@
 pypdf
-pyinstaller
+tkinterdnd2
+pymupdf
+Pillow
